@@ -1,0 +1,106 @@
+; File written on Thu Dec  3 14:30:37 2026
+; dnssec-signzone version 9.20.30-1-Debian
+delta.signed.		86400	IN SOA	ns.delta.signed. admin.delta.signed. (
+					2026120301 ; serial
+					3600       ; refresh (1 hour)
+					900        ; retry (15 minutes)
+					604800     ; expire (1 week)
+					86400      ; minimum (1 day)
+					)
+			86400	RRSIG	SOA 13 2 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					QnMl+t6cKEYx9u3NR9LolokVsYgWai6FGWlC
+					UtX9qPD6Cz6MqVJcm8A1D7QljEXYwNSQSmLD
+					uZiyN1SeZ4JzKA== )
+			86400	NS	ns.delta.signed.
+			86400	RRSIG	NS 13 2 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					FGtMsZhYYWMu8NHr7HPIY+svQA7JgPoMbKD9
+					Y94LMSFYlHoXgq9SfhhqWbkZ6xGk6CixkKrC
+					SEqcVg9RYVqazw== )
+			86400	NSEC	alpha.delta.signed. NS SOA RRSIG NSEC DNSKEY
+			86400	RRSIG	NSEC 13 2 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					HMG/DpAQEnolHvOColPGmPwpe1WsoGfZ5o/F
+					+lt8zBHe5IrPaNzDaQ76i/e4dVO+Ot5nggy3
+					KuKcPmxw5oXyuQ== )
+			86400	DNSKEY	256 3 13 (
+					wOph6qcOw3C7f8JoBg9JzOwfL7qTy0o6+VAe
+					SY8Jpe57y49xNUNM9iuXwqP0ru/okpw1TSeG
+					XrGuynbXC1txtg==
+					) ; ZSK; alg = ECDSAP256SHA256 ; key id = 63157
+			86400	DNSKEY	257 3 13 (
+					7kvjzhQ+J944AusXRjJcjGFrhbWThf+kKuUN
+					wVvTMPTEhVdePbs/CrsEk+ysXQYhDVT7zs4x
+					f7NGjEFBMSMWjw==
+					) ; KSK; alg = ECDSAP256SHA256 ; key id = 55416
+			86400	RRSIG	DNSKEY 13 2 86400 (
+					20270102183037 20261203183037 55416 delta.signed.
+					w7fDICfhRGyRxXdaWwvRKWw8jJd8idDfz852
+					n9RqAkZitbpDWKdRYtYAZ79dGm1KLI1ua1Ut
+					6vzGMiRCzL1kNA== )
+			86400	RRSIG	DNSKEY 13 2 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					LZFahwrslDEa8kMvM52VLpSCrpe4J9FYOail
+					hvllZmHYlu/JlrpGapc9jmiIKv2Q0upzoP6u
+					jLDvoDUWOziM0A== )
+alpha.delta.signed.	86400	IN A	172.30.0.86
+			86400	RRSIG	A 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					2Mg0pjt/hy9UuLKUiu4Ofe2bTzqebs3wGGec
+					9a2qrUoPe/AGFnlOwwZccEMZil90sp03+daI
+					MTKzUL3LioS8Tw== )
+			86400	NSEC	datos.delta.signed. A RRSIG NSEC
+			86400	RRSIG	NSEC 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					WLOsxxNPkKOzUBV8qako61oVX9nTsUC8NM+x
+					cKFIG3YQbLwtg++Qb8FUBH3pWABTnHmxHfXJ
+					5qitWMq/G7Y0vw== )
+datos.delta.signed.	86400	IN A	172.30.0.87
+			86400	RRSIG	A 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					2TpIVBTUYurZQNODfEGKFQtQsU7VhRcHQ001
+					m+CzJRqP5mwIreC4hW2jMjZr/PkyvDbo4XSn
+					wFjVUMA355zsQw== )
+			86400	NSEC	mail.delta.signed. A RRSIG NSEC
+			86400	RRSIG	NSEC 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					TOQpJd64FJzMt700E8igY/8wb5qr1has33/r
+					D1tN4ESjOn5fwKytI6ue+403IFlJC1K8leED
+					sduIXqcuEkIYxA== )
+mail.delta.signed.	86400	IN A	172.30.0.88
+			86400	RRSIG	A 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					VjDbiyuYBtJ90rU72s2m01XhdKvMtByLGW2p
+					tY+yHLXO46QCSntnO41UhpJuqFGFNSFXFdPp
+					DbGkDCNSvZIa6w== )
+			86400	NSEC	ns.delta.signed. A RRSIG NSEC
+			86400	RRSIG	NSEC 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					4pla/H+r6Z1h68xAGBSRQKWKznnwgEM43mwF
+					b0eG4arpCOkHbEPTvtIU41xXBtoGttxbCmmU
+					lmQTw4TA91ZNEg== )
+ns.delta.signed.	86400	IN A	172.30.0.41
+			86400	RRSIG	A 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					h8R6rSS2WTtrAaStS9dNfPEWetUxVyHb9P74
+					kSj6rydG4k4iw8cYzYBQL+B49Viam60We1Aw
+					KRfwqcbnYbbxiA== )
+			86400	NSEC	www.delta.signed. A RRSIG NSEC
+			86400	RRSIG	NSEC 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					5/eIe4fi+pOk03kYSg6MZAZLuhAnmPkshBKz
+					m/iL21Zv7HO+XmP/LxOwXg9cE8df+KEMfAWb
+					EBfbBjS0GYIjEw== )
+www.delta.signed.	86400	IN A	172.30.0.89
+			86400	RRSIG	A 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					LRfCWosLYZwwFgIRwoQVR9vH/EkZvZI3C461
+					kbYX1VeaOJ1KBlPHOnkslleP8TKyj2kUgCFF
+					HRaz7e/oEPuFOg== )
+			86400	NSEC	delta.signed. A RRSIG NSEC
+			86400	RRSIG	NSEC 13 3 86400 (
+					20270102183037 20261203183037 63157 delta.signed.
+					Rbfw2m5nuL37f8zYbWb6FjVNFV8FSIccwvya
+					cV+qxMxSLoNd2Qm2Kg0jpc4sTRmaCNaCwirB
+					cmQpxyCZEg2XbQ== )

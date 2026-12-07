@@ -1,0 +1,16 @@
+$TTL 86400
+@   IN  SOA ns.caduca.test. admin.caduca.test. (
+            2026120301 3600 900 604800 86400 )
+@                IN  NS  ns.caduca.test.
+ns.caduca.test.  IN  A   172.30.0.70
+www              IN  A   172.30.0.95
+; This is a zone-signing key, keyid 31289, for caduca.test.
+; Created: 20261203194838 (Thu Dec  3 14:48:38 2026)
+; Publish: 20261203194838 (Thu Dec  3 14:48:38 2026)
+; Activate: 20261203194838 (Thu Dec  3 14:48:38 2026)
+caduca.test. IN DNSKEY 256 3 13 KERcpMohugGmARGRUarxU9TfNjQSECjfWcemlb0Fj3SdJ2kBlb38jeCB IYDGMnAS8oLeI9TYcplzuer2kUMG7A==
+; This is a key-signing key, keyid 62111, for caduca.test.
+; Created: 20261203194838 (Thu Dec  3 14:48:38 2026)
+; Publish: 20261203194838 (Thu Dec  3 14:48:38 2026)
+; Activate: 20261203194838 (Thu Dec  3 14:48:38 2026)
+caduca.test. IN DNSKEY 257 3 13 xLCwGQLvJAahJSMyQc0M8nwqiJ+IFrnmRhRAPyjfu+raa77gtckwhtrE 5iNzoTGV0h5MJ0tHTnA5Gb01b8qKAw==

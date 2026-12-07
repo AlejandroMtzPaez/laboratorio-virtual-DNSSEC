@@ -1,0 +1,40 @@
+$TTL 86400
+@ IN SOA ns.root. admin.root. (
+    2026120301 ; Serial
+    3600       ; Refresh
+    900        ; Retry
+    604800     ; Expire
+    86400      ; Negative Cache TTL
+)
+@           IN  NS  ns.root.
+ns.root.    IN  A   172.30.0.10
+
+; ==================================
+; TLD UNSIGNED
+; ==================================
+unsigned.       IN  NS  ns.unsigned.
+ns.unsigned.    IN  A   172.30.0.20
+
+; ==================================
+; TLD SIGNED
+; ==================================
+signed.         IN  NS  ns.signed.
+ns.signed.      IN  A   172.30.0.40
+
+; ==================================
+; TLD TEST (MALA CONFIGURACION)
+; ==================================
+test.           IN  NS  ns.test.
+ns.test.        IN  A   172.30.0.70
+; This is a zone-signing key, keyid 29209, for .
+; Created: 20261127005536 (Fri Nov 27 00:55:36 2026)
+; Publish: 20261127005536 (Fri Nov 27 00:55:36 2026)
+; Activate: 20261127005536 (Fri Nov 27 00:55:36 2026)
+. IN DNSKEY 256 3 13 sV/8I21vtHM8ceKY6IUVCC2BLwTEfW3nPbgV2GyedFbH6DKfFCJb3sQ0 xM4cFrXROkPwAjL425xZVEF5i/+ZgQ==
+; This is a key-signing key, keyid 60559, for .
+; Created: 20261127005536 (Fri Nov 27 00:55:36 2026)
+; Publish: 20261127005536 (Fri Nov 27 00:55:36 2026)
+; Activate: 20261127005536 (Fri Nov 27 00:55:36 2026)
+. IN DNSKEY 257 3 13 DDDmjI/4iJo2D39Pwiyb5eKqPFUJLdkzqje85s7+47J/I7arBaneAbyD n7z2EjhkPwfiKm+dLgTUGkpYfeuvKw==
+signed.			IN DS 30778 13 2 02EC39219729E40BC74414E23E8A7E9DC0A978DD22546F33F70231F1 E42AC4D1
+test.			IN DS 58394 13 2 73F0FC34CBDB4AB2190ABE61237A5E08AA0DA306F371C1A2A7F34A0D 4F9B6AAC

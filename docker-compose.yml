@@ -1,0 +1,127 @@
+services:
+  root:
+    image: ubuntu/bind9:latest
+    container_name: dns_root
+    volumes:
+      - ./root/named.conf:/etc/bind/named.conf:ro
+      - ./root/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.10
+
+  unsigned:
+    image: ubuntu/bind9:latest
+    container_name: dns_unsigned
+    volumes:
+      - ./unsigned/named.conf:/etc/bind/named.conf:ro
+      - ./unsigned/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.20
+
+  alpha:
+    image: ubuntu/bind9:latest
+    container_name: dns_alpha
+    volumes:
+      - ./alpha/named.conf:/etc/bind/named.conf:ro
+      - ./alpha/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.30
+
+  signed:
+    image: ubuntu/bind9:latest
+    container_name: dns_signed
+    volumes:
+      - ./signed/named.conf:/etc/bind/named.conf:ro
+      - ./signed/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.40
+
+  delta:
+    image: ubuntu/bind9:latest
+    container_name: dns_delta
+    volumes:
+      - ./delta/named.conf:/etc/bind/named.conf:ro
+      - ./delta/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.41
+
+  epsilon:
+    image: ubuntu/bind9:latest
+    container_name: dns_epsilon
+    volumes:
+      - ./epsilon/named.conf:/etc/bind/named.conf:ro
+      - ./epsilon/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.42
+
+  zeta:
+    image: ubuntu/bind9:latest
+    container_name: dns_zeta
+    volumes:
+      - ./zeta/named.conf:/etc/bind/named.conf:ro
+      - ./zeta/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.43
+
+  beta:
+    image: ubuntu/bind9:latest
+    container_name: dns_beta
+    volumes:
+      - ./beta/named.conf:/etc/bind/named.conf:ro
+      - ./beta/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.50
+
+  gamma:
+    image: ubuntu/bind9:latest
+    container_name: dns_gamma
+    volumes:
+      - ./gamma/named.conf:/etc/bind/named.conf:ro
+      - ./gamma/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.60
+
+  test:
+    image: ubuntu/bind9:latest
+    container_name: dns_test
+    volumes:
+      - ./test/named.conf:/etc/bind/named.conf:ro
+      - ./test/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.70
+
+  recursive1:
+    image: ubuntu/bind9:latest
+    container_name: dns_recursive1
+    volumes:
+      - ./recursive1/named.conf:/etc/bind/named.conf:ro
+      - ./recursive1/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.100
+
+  recursive2:
+    image: ubuntu/bind9:latest
+    container_name: dns_recursive2
+    volumes:
+      - ./recursive2/named.conf:/etc/bind/named.conf:ro
+      - ./recursive2/zones:/var/lib/bind
+    networks:
+      dns_net:
+        ipv4_address: 172.30.0.101
+
+networks:
+  dns_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

@@ -1,0 +1,16 @@
+$TTL 86400
+@   IN  SOA ns.sinds.test. admin.sinds.test. (
+            2026120301 3600 900 604800 86400 )
+@                IN  NS  ns.sinds.test.
+ns.sinds.test.   IN  A   172.30.0.70
+www              IN  A   172.30.0.96
+; This is a zone-signing key, keyid 59766, for sinds.test.
+; Created: 20261203194846 (Thu Dec  3 14:48:46 2026)
+; Publish: 20261203194846 (Thu Dec  3 14:48:46 2026)
+; Activate: 20261203194846 (Thu Dec  3 14:48:46 2026)
+sinds.test. IN DNSKEY 256 3 13 KifA2VKrRZyeva4OwzZUfGexpLGBXCFOJ6VJqWGtfrZt5jJKqwdy6JIV FEKSY91YBwlyQBOmvccszb4h8XcBjw==
+; This is a key-signing key, keyid 62840, for sinds.test.
+; Created: 20261203194846 (Thu Dec  3 14:48:46 2026)
+; Publish: 20261203194846 (Thu Dec  3 14:48:46 2026)
+; Activate: 20261203194846 (Thu Dec  3 14:48:46 2026)
+sinds.test. IN DNSKEY 257 3 13 7d/Y0TyumPhIf0GTAYnU73lz0jtqReoq7pHyQnR1wfgDRvjA1JPgsLCr 9rC4Uwk8hOj0qWTdQsLsKaAOKkhLOQ==

@@ -1,0 +1,250 @@
+; File written on Thu Dec  3 14:31:35 2026
+; dnssec-signzone version 9.20.30-1-Debian
+epsilon.signed.		86400	IN SOA	ns.epsilon.signed. admin.epsilon.signed. (
+					2026120301 ; serial
+					3600       ; refresh (1 hour)
+					900        ; retry (15 minutes)
+					604800     ; expire (1 week)
+					86400      ; minimum (1 day)
+					)
+			86400	RRSIG	SOA 8 2 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					RYgh0MSi5CsrTquomM7KnPZQ0HNW+SmVUbh+
+					biVx0BDTxN+58y6p5Ff+MhM6QA0U3LZdN6WH
+					AO/IoDcBRDbAK1opIaZHVz68NB44mHxEYOYt
+					CCyGuAkC0olEuGBRgecjq4tO0mIlTFNj/sOX
+					WdO1ZMl3GdRd5tXFr00VuvE4/l01QleQk+te
+					LISjyTQBzYs8XkXTHzB6PZjDQEMOyFsuI88e
+					GUSpuexEMRCfIaIm8fhmuPKOodc75s+KpdRK
+					c9fMKmTHT4RSRs2OAeZjtA68Adv2k/7Gaepm
+					GdETaTs1SCuyEbVUilgxdKqv5w+ISBEAoVcb
+					+Wgfor5PN+r8v1opkQ== )
+			86400	NS	ns.epsilon.signed.
+			86400	RRSIG	NS 8 2 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					gv9BN+PFt3Y/Fd5HHUNiJbGc/IgcfDjtEGMn
+					36buHqN2fK9p6VFh0glhGNBQEPLmbrg3si3j
+					zu73sL/WygPlwffmd6WoWcRWyJ4WHunhwsuI
+					s028VgVUtSYxfSfKEi/qe0NtPLYmTCAm6/hd
+					486GZJrOuZ2Nr4vtwS4CS+roH7u7je8GFjLD
+					ETxiiuo5paMkhvCCOsy4nKMv+OzwXu2dJ7fD
+					YoQ76+WJPb3m9GLdt9S5ZZTYBXdU8L4R1a7J
+					uKjj7Denf8UQFQ1FsDJx3TyaDjkJ4GTq6aoB
+					Rk2vaPQV2YXnm0QQgjbQYyw62e3ks9RELkuQ
+					+dsgaPbrQo/MoP4CaQ== )
+			86400	DNSKEY	256 3 8 (
+					AwEAAZLJ/ocYobe52nC0hFVGL/OK+C3SH+Rm
+					+HPVqO8qx+Jauf1oLC2lWyb8+qZs4zu4wvTV
+					wUCxmhb82R+a1idYqUX1Z1mN0WLUTVnHemCp
+					OPQ9WGBT43L6hUtcujUBdnOg2Ml2lbsb6T55
+					ugEowOn01V4TXMb4MSz0MhUwRVav23t+cip5
+					jJfIqYN/qLmQXwvjyrzOFHGHKpDrxgIVbOlB
+					lhKp685oEJEKYsCb6ZFc4pf7qt8PELTRDKo9
+					F3el7KfHK7O+C70g4D3E86+c3h5UksLFuAQT
+					W/PbqWd4cgd3PsWGCGia8qwE3ZGey4v91U93
+					pgEp5vfkY+4POYy/JKMpCOE=
+					) ; ZSK; alg = RSASHA256 ; key id = 43029
+			86400	DNSKEY	257 3 8 (
+					AwEAAcDPRR1qA3x4lqBS5OWTDcOK8jey1jd6
+					SNotj81vkUIlE36q1wicJPu9ZuXGhNHKTbrM
+					+sp5GL7Pdl3deFoOsupIm1l8MPKRhp07dKiv
+					3HpYtDTQlD9cdJzX4g+u5F4kLdoIMyxe4RCf
+					3Nz4XPqvj29jU18Ct65AHeanzgvnd/tx68kg
+					W06A8/M+y6HRYxpVRvczszc9QwYJ/2zLCCBZ
+					YAXzyrx4AE2wR9L6QMOGg3RsMrJrcChpHLgF
+					h4HJTrtStvnt0Ng07LoPVjQ3tZTKJ84LEiL/
+					FifTbj+XCiFabK5hjI+BoDbF58lMBvCT71VB
+					sVNe7izYvuNXApXjTkxiA6E=
+					) ; KSK; alg = RSASHA256 ; key id = 64274
+			86400	RRSIG	DNSKEY 8 2 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					PjXYZa14yZf6MaEv56UHbnVeE9XdyYhsdMSG
+					EE9Ks6rn385VVVFbIUc3MsmmojiCWb0QaqHQ
+					hKUNeerQS3+3k7RL+OHfbhhdrXalfL+75k8n
+					4l303MqOAJMI8bvKCDKPbUFtk3G4vU+/tM9+
+					FwUSSyx4OvDnXIVjij6GG8fjyc9r1I5jsvbB
+					SJ6wyIbN96nY+OwSJg+UR8NMTyLGHanbuniE
+					wOblCHVOJ9wXexOLGP6lY9Yjpi1tMWAbM4Dr
+					OalDIwUGiUkzfvaoRDux4Ndqo0xm3dmnijjk
+					Xt5zE3PhjiXTIScryNk2g06tEq/UlQJTqYT5
+					x3KTMs0pXiS2yRsvVg== )
+			86400	RRSIG	DNSKEY 8 2 86400 (
+					20270102183135 20261203183135 64274 epsilon.signed.
+					vad2MLS1/Ew7YX8IiiiaKf2tdZh9booKDM3F
+					E0JHPDI5x6Pg6gCe5uqFDwYooGKZlogj9dVD
+					stgqqmTYivWaPlTfIZoju9Mnma4/jeS2QE0a
+					o+UfMkIHlgci+2+K+VFfKaaGQqpxoFE4vkTH
+					lzE9kSEa8qsv+l3h2o2TlnjCzGlenaCZAwxh
+					zrspaxFXI1M0xPbH3XMVIjgeVtSOjuK9QHXp
+					YAT9MNboe12p9Zhs8pWQ/SGh6X4amfKP2jQv
+					Y6RHdfQTBHKm0Yb0kMihyFhceyimFMUdBPfk
+					S4I9kFKMVKW7K1/OdNKIp/1hUa2nZIK7TOpL
+					Abito3+WeNYQuKnIaA== )
+			0	NSEC3PARAM 1 0 0 1A2B3C4D
+			0	RRSIG	NSEC3PARAM 8 2 0 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					OyZv0SLYzfvAbGT4PX7zntvNrOdNAsLQ6SdH
+					IP6m4483cg1BvAuIeviJGBiOvs+HgbNvLaT6
+					XXX2bMK4tjzWEGxZO9Ov5mbz/ZO/zn/FsRIK
+					C3zdhRFeZeWIuokeUha4UpTwqffVx6U+ve5W
+					8MEaIQGUENgGxq3WFQ1urqDZRvvrXqpTvi6J
+					trtan2r+VPPtAzJ/CYA7YYujViD2Awp5ARFb
+					bQwqN0df/79wwXwc9lGamyxmuLC4PkpOxwg/
+					KomBKax0dpz0SFloJrrTBa+hNxz9NZa9pD3h
+					hEA2HKx+IiXcCRgIfRNZHhokxYAZiuvkem35
+					0LlOSmJ5bRlqxbjOQg== )
+alpha.epsilon.signed.	86400	IN A	172.30.0.90
+			86400	RRSIG	A 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					Yk+4A6mj0gTTj4pbCklhVEKTsLX834hpjVVa
+					JlU7rQ3bZLtOqTCJVTgYOwOmEEVu+z91r8lf
+					c4SMF18If0to38RYet+H4GvNT6oPo5wwUVfD
+					5QV1fpoXAbQNkA/P2alY/MpwYM7xZzJGiVd9
+					SNxGo5F6J8JW36yCzWAms4MH9WtuZvkkdORz
+					3YqECtMgrGL57ipkjUi+W9hpMmTm8xmpKlGv
+					j54RaxoKWQYCtWGbcm2XxrDhOYpVSwHAUk05
+					AT2bt1P57+DNBznOzXyTmWlg8Zu5Ow1Zuml7
+					UcW7LKgnb240Kslci5D1a6dlzrl/r5GU/7Kj
+					43SiHJu3KfdLAzHt2w== )
+datos.epsilon.signed.	86400	IN A	172.30.0.91
+			86400	RRSIG	A 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					bJ3bys5pd8AxKjjDrFnqYR9gHM5m7BE/eNqr
+					xM2ItWFq3VApb9ryw951GhepiK/GkSdPycXU
+					l3AxSFIPECGksH4V8uBWLzji8YGKDwiwyuy4
+					zMwSbz92Ikd3cU8tORVh0pDmYIhq4Hp6rKTo
+					K8ftAkuQJ49KDpsF7cfoNgijm1jCvW56f8Qp
+					26rOiXWFWX7fHQp2OnkNHAcv/yWMQFD2O20X
+					Z75rsAovGBuIcIokcD4NekplONJnUh+9Bvq/
+					gmRY4xcXZfvZml67fuPbIaAuglmTcnlnMrGJ
+					JhXUb4Ua0K4+0P0M9lUkbtV2lCLyzEd1H+Tx
+					e6YuE05Lx9vIz5k1Sw== )
+mail.epsilon.signed.	86400	IN A	172.30.0.92
+			86400	RRSIG	A 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					PCbEwFXCbj7uRpI9fI3a0aV/Of2zKunxeMw0
+					tZtkI8tR+FDf/Xla87RYMBQngIjdnKnnVpQq
+					68qZ4VwP1nmQAbGXQwTbz/9TG1QZwI4adfOb
+					bIAVXcNBZcLQUU68Lg15MzWYJ9a8hjXDrBG3
+					27ggE8kbTvykQig79tyZSzqPmazHXl9nBDe7
+					KEEEy0NRcx6atVvzxIEPHsWv2TjgIWDfJN/F
+					CUJCbDImA7fDntBwIhQCs0V94cHmLMpa3qSE
+					SY9w2M0QFrDcvBNOHbpgG5upKWJQVjoXATjT
+					S+4P5ppt4L4PhwI6zQh70PFt86BtW9BVrohy
+					rqbJwF72GuzNXnR5/A== )
+ns.epsilon.signed.	86400	IN A	172.30.0.42
+			86400	RRSIG	A 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					RlHXhpl8fTveRdg8PhWCu9jM9HMfIm4aXZfj
+					rnaTvAYcbHEf5BuEUairfEXfqAGxbqzx+ey7
+					BoU0qv0jRwMTmlMGZmloXMZGFT2FHeX/aavN
+					oH/ubn9lFFlkT6WACjcDXZM5Zg8gg9dEKnIO
+					FQhT7q19sCNFjYbGNVpvCkJNSmCOA6YVZ7SZ
+					ZOqWLspQX3xIz2atzVWibVOYbmTCxOdUkXOr
+					yxhRTrB1MtuXoCg9wXKQjHDW1vTr9DWzMQT4
+					i4qrYR7o9px4/8mHI6AKceOn0ZZtrM4AV9ZX
+					/dn1VOBTdTJYZjYySLpyYLOHlFCLJY8vky4W
+					NJY5o2OpRiDC8Gm4ew== )
+www.epsilon.signed.	86400	IN A	172.30.0.93
+			86400	RRSIG	A 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					A+FqIXPuBY3TXe3X4QU89Zw0nhEK4frjviAb
+					ITPVpFoK0ghuMnMcO7KY2phw3XFBNr8rUWAP
+					9Ky0/79Xedrg75aVchF9KOdWto3+zNqdK5Zb
+					LVPjq9HCZee7v8XzEM+H70QzdAhV1G4n4orl
+					ByLw3GHH12FQNu3tOII0fMuLd7geyVtVhaQT
+					GdSyod4gJHacEwTUo4syv1U9gR+E3vIUv2Cz
+					xJOvhc8jWZvri7NExjDwgfvuVjjAK3t2iLdY
+					2bhuDSO7bYYVOvb0uO358xoRuTEaH1FL1Cb3
+					IFe6KelDQOyOcHzpqLrGpZrGKaLyQImLu14x
+					AWF+uVQo4QpCNEoWnw== )
+2L03TSBMANR4IHTST3TJO9IEGNFSF0RI.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					89FA1SVB3P7CCDPUQHVUA3QB2B4O18PR
+					A RRSIG )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					RrpQufLsC4EzNFTS3nyOyxp7O3ailILHc4Sd
+					9xeqfASTSjQqhn8gsmXOL/tpuDnX2O4Nfuv2
+					UdMG7IQZgMR1L1L+lZVAFbVcs0Ze7d1jpgdy
+					/ute7pww7zOeOS75pkjaavtBWK5QK+mYqL8r
+					3X5F0yCrKAqZF3E+as31uD6qP8pgBHGpE0U6
+					Jz31XgRbTw2L2aeDYcnTzwLQqFFsGT+fsSnr
+					Svwmopvblvwfl3ix5FGlBMMjHrnVH/+OuC8q
+					whGkLHO6wRxR8wyZRimFNlgTlT3cOGC8/1ko
+					Cte9v/1Uv945X0xZ4OxHFahPaotr1j7WbKpq
+					BF9HtrCZTiQe7SVIwA== )
+89FA1SVB3P7CCDPUQHVUA3QB2B4O18PR.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					DOMT8K4LM6OQGF5MEQ4E5H0JEDG9Q1QR
+					A RRSIG )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					iGhyBEx+nZjos55FnL3YLY8z//IzTQykEt5m
+					qrdcvuC6iANWq7gFF3L+iwAgZE9LlbYaoMEF
+					jd3N8E2HFW/RRFBPinuqHJhez2QInIsLar8s
+					llgmnBIrVLAZtDr2cR5aMbHQJF7dmde8BW6E
+					yXdAh2MjwDyhMwMqcGPdoNZPqHkALDqbN7Yg
+					G+gPafH/WY/XibGirIwz5W8mj2ez4YC2rPts
+					GOz4TEHsncxiZO/2lVFRouGYm5TfjPyXzx9V
+					N5lHxxvf9NqBMhFNX/Ql3Oe82vauMu34q1Jb
+					FPM4YSpfF201cr6/LNQsowT8XD4WnnQ8eIdl
+					7QP+RKQdZM2Yufb0fQ== )
+DOMT8K4LM6OQGF5MEQ4E5H0JEDG9Q1QR.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					FVCFNHA8FSJRURMNG68286DUCUHUU6H1
+					A RRSIG )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					UasIqezoDBLWNRJrQghzZ7GhCdB5yRvWnK5T
+					5fEZ2UcGLZFJJoWj2Dw2zf4u5Qb6NXEy4hje
+					vKyLH5Bq9g+Le5IDYw9tLG6U4+COpbGLsdkf
+					uytgZOyEHGv/FAnijvObnZCiYKeuOhGdpVaW
+					tsvYem3hD7YypBjgYG0qF6riB+5UOEobAVB7
+					wBMdemgvrLCtRlLtI8WbnallEtLpf1wGaexT
+					MT7JHLefdTCO4pVe3BMLHYCaWS9NA5wpj1dm
+					2umUl5WYCbXMHMdZ0H/Ctd6CFnEbmAUftMw4
+					1WwSsRGLJtEJCG+bWE9JGOr3SirE/elN4NjE
+					S6AdR1NajhWFZDRfSQ== )
+FVCFNHA8FSJRURMNG68286DUCUHUU6H1.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					JBI7BKDQJI42URR53BB692C9MI2M70V7
+					NS SOA RRSIG DNSKEY NSEC3PARAM )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					jnuY73Qd8x6xegHnUqBwGVQoirF7U9g2PIFq
+					Q2xzJb23o4l6gVz/M0ZJGc/JoSk7N9PB9Y/w
+					2QgNOgYpaD5uDfW7rJcA54yj1AduVeijJ1Ex
+					XtZxnc697k7UUxmY+nRIB9icOD4EwIvhVQ4V
+					PihdMvHkTRfpJNQMSNTqXwRdGApXduyughWS
+					Ps5yu8l9sadaLT74GcUDlw3n+3l3wV1S8vJh
+					zM7ngMsOVrIYLXpMcXQZ+P9JOnOwg+ph9aoF
+					VLeZEzcmBTjBAjp6i7A4taMTzXkomXo++XS6
+					3SX8d/JmN/6tHCVgqB6HHj7KRW3+RDiPkG9S
+					RQ6o+ktwEhbsaUFgYQ== )
+JBI7BKDQJI42URR53BB692C9MI2M70V7.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					MHSG7CDCL8R44OTGNHN1AE93S83IF3P1
+					A RRSIG )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					B4gjDjTqJvt5qFsZPFrXIHNleyyW4XAzLDEd
+					F5Huf1BBH+00pAhZPnbmw2olH5WEKIH+GOWA
+					t8X5oyrq7ut/ZMvdByva/G9WgfR20s+0PuC+
+					v25gZyXylN9+qYblpWBeAC3Pjll5vThbIckX
+					ZcdTPPD7VjKnrksRDwDo0tWsaTl/KevwQ4B3
+					GuoXXlZ/5m6VQf+DHQkNSn/7dyG3QrkWY8Vf
+					YrPalk4LCLlk3z7/GfdKmi77LyYHyiCB551u
+					JyqzQ3l55ci5A0ndE/U3NaBYLKXGDXHgB3RD
+					Pq9L+8i6w2ZoB4xsw9Z0j2dPLWvwxZj9DZsb
+					qXU3f9bjLOdoMI4HHQ== )
+MHSG7CDCL8R44OTGNHN1AE93S83IF3P1.epsilon.signed. 86400 IN NSEC3	1 0 0 1A2B3C4D (
+					2L03TSBMANR4IHTST3TJO9IEGNFSF0RI
+					A RRSIG )
+			86400	RRSIG	NSEC3 8 3 86400 (
+					20270102183135 20261203183135 43029 epsilon.signed.
+					HtCerR3LkpgE+xCy+zUbsOy6dvxMy/q9K7F1
+					RW27FWpjovNB6NSUfMppr4OL3HQHG2uKti4v
+					KtLVjWBTN2KQZC0mFUo9eXsz/79LDqwaipE+
+					GTBjh6mm0RFRzInTj0kMGQ8F+Lfl1/67ujtr
+					nZqblGVBmq9r+dy4owJ0ihwha+Kz6bELnRJm
+					1Ucu07RFSr0mB5vnfKy/OaGf7YjX85rUk5s8
+					DGVmksIpgdPWW96nuBcha+RFOeFGZ4soz4Hx
+					MKltOzAXCrgi0Af7KlQqxFcpay40pb4q/gS2
+					4S36ys5qvxGR0qzRDoG1B1PqCFnQR/6QFPng
+					JeFZiLcmojzvjGiQpg== )

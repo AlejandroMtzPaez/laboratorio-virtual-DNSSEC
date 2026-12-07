@@ -1,0 +1,19 @@
+$TTL 86400
+@   IN  SOA ns.delta.signed. admin.delta.signed. (
+            2026120301 3600 900 604800 86400 )
+@                IN  NS  ns.delta.signed.
+ns.delta.signed. IN  A   172.30.0.41
+alpha            IN  A   172.30.0.86
+datos            IN  A   172.30.0.87
+mail             IN  A   172.30.0.88
+www              IN  A   172.30.0.89
+; This is a key-signing key, keyid 55416, for delta.signed.
+; Created: 20261203193009 (Thu Dec  3 14:30:09 2026)
+; Publish: 20261203193009 (Thu Dec  3 14:30:09 2026)
+; Activate: 20261203193009 (Thu Dec  3 14:30:09 2026)
+delta.signed. IN DNSKEY 257 3 13 7kvjzhQ+J944AusXRjJcjGFrhbWThf+kKuUNwVvTMPTEhVdePbs/CrsE k+ysXQYhDVT7zs4xf7NGjEFBMSMWjw==
+; This is a zone-signing key, keyid 63157, for delta.signed.
+; Created: 20261203193009 (Thu Dec  3 14:30:09 2026)
+; Publish: 20261203193009 (Thu Dec  3 14:30:09 2026)
+; Activate: 20261203193009 (Thu Dec  3 14:30:09 2026)
+delta.signed. IN DNSKEY 256 3 13 wOph6qcOw3C7f8JoBg9JzOwfL7qTy0o6+VAeSY8Jpe57y49xNUNM9iuX wqP0ru/okpw1TSeGXrGuynbXC1txtg==

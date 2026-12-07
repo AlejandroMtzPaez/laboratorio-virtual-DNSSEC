@@ -1,0 +1,166 @@
+; File written on Thu Dec  3 14:48:57 2026
+; dnssec-signzone version 9.20.30-1-Debian
+algoritmo.test.		86400	IN SOA	ns.algoritmo.test. admin.algoritmo.test. (
+					2026120301 ; serial
+					3600       ; refresh (1 hour)
+					900        ; retry (15 minutes)
+					604800     ; expire (1 week)
+					86400      ; minimum (1 day)
+					)
+			86400	RRSIG	SOA 1 2 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					iVWhVwY8zryaWLd94M7m7Ks5riyRO80wI9En
+					91MtQ6Vo2BbkyMhHr//iuSp/IHhPDabruFGl
+					Chkll8qpaJ9/CHuP2hY54DYsAbHMZeQMC+aQ
+					qm0NZj2lXTAflX+FnVjtOFnE+wCVgVI46FJ6
+					qaNrlkmOatT5iIEj65uzUjomOFfMlUwESe2f
+					RbM65qApRc6+UsVxLNUWH79h0ymyCJASYOON
+					VFsTtxlgJPDDjKEqcgN6G52yc3LPmB5Ai9Qn
+					sB3wv/jPe3nopILgeA14FF+QwStHDNRDj5SO
+					xSyafYk/fpi6GBgkgFh9u2P+Ttny0OFEF7Fz
+					KZl2rZ1MBZzWOfm4eQ== )
+			86400	NS	ns.algoritmo.test.
+			86400	RRSIG	NS 1 2 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					SKUXSYJCZ17YPaiITCnQi4l/Eo7/6vadB3B/
+					S+mMg1XUYp6yr4eZSw7rtY5hkqLyozCemwVV
+					DCFk478RrjSS4N+r4ToNisnICkzPhf0dwUEg
+					uq0VOi97bXynxr1zrUm3u4XoDEo2YiTabPK1
+					hmBDY6XS3gOumhsaKTqJWyiGaaEVrmea8D1G
+					p/SzmtEEIFUBO1EadFrnw/Jgwhxg1BvvvZ+I
+					KiPjO+cvyAlPEKoPcKimvZqf8BgifDMMGFhd
+					Ued9esmLJuYXhYXxo1R9jl8d3bcfQxWcmCkr
+					H9NlzJM/14CNcUvf5dkn5y4ryn9fVjO6RKUn
+					Qnc2fqPqVkvw4gm9fw== )
+			86400	DNSKEY	256 3 1 (
+					AwEAAbroCT/dI9oTbJYX2UwVUxTnTLTpJ59O
+					nVnBq3UrcJ/uaPVWjmM0wh+/92ktQKENfchs
+					ANgxyiqzeA2ebdgbfwU3AgnlEO2jWvTD3H/R
+					EeRMaggqUpTVlrPK0ALnw458zxtQ+N/QI/CC
+					Vio7/6AujY9EqvWlklV9d/lxtkFEbyfs4siN
+					eUZDoQTSZ8fDm2L8jxb7LcJBrg3cKRF0Ef91
+					pu/dfTDvceGstoeVjkHf5TmV0LjAKbFxwMzq
+					KuezO6PHC2/HSXhFo4OZyetKA7tQxzGf6Sfc
+					+VSG2KZAwa9sNJ5B0+acjKpzRTTV/c3GF6T9
+					Ke7stxcX+GwlW5Jp/l51rP0=
+					) ; ZSK; alg = RSASHA256 ; key id = 14806
+			86400	DNSKEY	257 3 1 (
+					AwEAAcomg5L7hcme8Zx4SbPSVBdIqczklqQ3
+					1qUPCJ1VnSULHkQRiFc1xkQDNINAlkwCgygR
+					OXqB6hjcBRw4rW8LTa3NtkigpGitz0ZvRtB/
+					ET02Zqtvo7kHhrHeRhAKwlc+GLRYw4AXCNjM
+					m6pki/4KvVE5h8XcQ3kWKi1PrLETR4OAS+nc
+					LiZqaccwB6A9m6EejkB2rQLyH0ijlg6Q1RSD
+					2t6dc1DOTYzpYu8TdIWNpN5rWLgU6ScZAGwt
+					GTTwwJigL/X8qSpR6G8OcAwi3wTyqfjHtrQy
+					HioPCZe5ccrVwvRq/5PgQ/WJKs/LWQFpHLxA
+					eSmsF9o2hsxM3yVBBiSV+ZE=
+					) ; KSK; alg = RSASHA256 ; key id = 14611
+			86400	RRSIG	DNSKEY 1 2 86400 (
+					20270102184857 20261203184857 14611 algoritmo.test.
+					jtysD4HG4J9ZnzdEepTXmAhOk2dcSnTRvppo
+					oK2eZ2gk+u0nXlJYhisso22t2gke+uAahsTa
+					iTDZu6auEMu1WYy/JRRYemVMIpxDCCnmuFT6
+					0YjxtvCATuDe8YH/q/hc23HUsEh86LkGWawU
+					na2u2fh6r1RvxioNobGmebXxAN+P1OHbOqo6
+					amI1rapbBY5OGJd+SkY8S27QWC1Cmt0TtS/c
+					j25zsBUYG3udir4e+9cePD4dipXUiXo44Gkq
+					5lNmTD3xhbHpj2AmNzUYatPV9tuM4tF9zVim
+					VAX2+nw+KpE2qPY/EiVJv9QYlTR/6kuedaxE
+					fwFGgBUw01mk2WjrqQ== )
+			86400	RRSIG	DNSKEY 1 2 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					TPlF/qA1zpvM+yipX1sFct/QgutHClmqKFc5
+					uqwONInG+6QSRf4ldYyUETiO5norkPtSR9Vj
+					eGsKo7OjcThbRVMfLmmLZkWUsmizRkbW9jUm
+					QT5wNOw9PyZCcNeQkP1kEYyC+/rn2et0GBrP
+					Ciqv8IZeKQxiUty70ZmmBbxJFbNri25jcdKb
+					c8TQja4X+Y9R2qzmXwF4i+jZMXsh0HvDzb7L
+					oX7jLvPWuFipfX1BoAOVDVLouq7Cobk8RCwr
+					TQ5P5+2GcPlZc5aaH0jwBAxa7Kix5U82psZa
+					d6Tlsr5MJ1bEUQExuH2Dq2ScwRvZpOpkftt2
+					eNzW+WrrhIivSeGKPA== )
+			0	NSEC3PARAM 1 0 0 55556666
+			0	RRSIG	NSEC3PARAM 1 2 0 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					tHDcqgEQNPXNgFoucwfQ3SeycNmvFgqeRigV
+					pkcgBwbBCNL3bGd7YOGcCnaE1/ja0uDoy/1G
+					0r3OzoTSuixJk4WuOURzdjKPfNowtHnIWGEu
+					TPTogCSzfxJfw3GzRJH1tF8s6ErCpTUgFFiC
+					HUN9feD/l3c1T/weO3nXPv1OrCp3ZG6KY8Hv
+					l9VDBn84H5Uux9/hlUZkdocFp8CiKBcpIwBl
+					T/tjovd+TV04/oQuPhuIpqsMrzakiD8tYqeS
+					q0pIVE2dxZOIYOZdX1+kzQpW2kEV8OVejarv
+					wce3YHOFcHHQYb4/trWV7jnHNWeToLQOjrCU
+					q4acukBR9Zdmkw8kaw== )
+ns.algoritmo.test.	86400	IN A	172.30.0.70
+			86400	RRSIG	A 1 3 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					bfKpsSbz591wjXFLvFrwG7kisPusNpJL5pRj
+					S8oEizIbk0PgTuCJofDJxnkAdc6YlQkXrUtO
+					QnzkRLuP+i+GLdRfsyhTKCzEVN9OZdes4FcM
+					N0wH9czBf55LMox6t3EW75Z3IB/o9P427FO7
+					R+hGesQPxFsdhbc8RZFJmpJa7uJsBXjP8HRP
+					Ead1KnB8Ep9lFrKWp6Hf7+WezmYsQTxiOSaB
+					RaDHPPGMZMRkUDB9VA7Kc2GnHNP4ykT8OEl5
+					hzGBV9RktLoV5+/5FteRZlQr+fXJAtUEEpV0
+					3gx5i+KIHIVSQ+lWqTVnv8e3gCsTV0Ebvmk1
+					3SK2xaFUAzubLdnvlA== )
+www.algoritmo.test.	86400	IN A	172.30.0.97
+			86400	RRSIG	A 1 3 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					QUPef5J7/2+BfOP0twbC82wZRB/KCET1OjSG
+					luabpSfpIf/KRnmKrFWltt9e+/CXgHw4u/nO
+					QTRwDT643Ww2w0CQrt84X4UqE9LeGrCVnREE
+					0qZjD0UbVV4JOmp8k4VI1MDcOtuIu9GHpruh
+					wTSk/U0oI+ChzNGwQsSQoVs8kFFIYcoUg7pP
+					NApV9VWTP67+qxqdXq7b1JrJ6aOE7GgQguTy
+					MS1IBxXvigPamQzmtZBNtMKG8Qu2iSc7EqY3
+					K3IlnUbyhCulApJxc9QVooAW5oEhv5WQKaCt
+					C3NlLWe0Io+FRBx7DKPeV+5dF+3kKiGSP7Vt
+					WOXcLLrEwi5+Uv5KnQ== )
+LBM3L2REGVRIIQ77J6VJ6HHFMDMR0RON.algoritmo.test. 86400 IN NSEC3	1 0 0 55556666 (
+					P1A1VJK0B5MDKDL0Q6IPTHB35C4E2DOM
+					A RRSIG )
+			86400	RRSIG	NSEC3 1 3 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					cAGjlVSnah4eumikwche+5OhrJb1kEBkID7w
+					L4qV/ntkSKepyrHd7JurimEBMaOZSIra6ig+
+					esS4ggk7efobRbLx3vP7R3zb0mvWy2QOnMhg
+					Ah0CIdNejYNr82VTlAWlE1K9gj2rLovyyT/l
+					2OWv79R6BHVBMzlz4anV8o8Cf3aBPpji43fu
+					77mvaAw0O0sYqU7LfW0pPJsocKrRyE7jI5F+
+					PxcLQhJSniiBBXaiKFb/yYDmX0mUrCMIoLlM
+					ZUZcfr627Xg1jUOdAcCbfZkMywfQPWjVgL5M
+					3uz6VKaRG9xbL5YtTgazfQuUWeSzTdBAqhak
+					Y3kZKjfFouqHV7GXhA== )
+P1A1VJK0B5MDKDL0Q6IPTHB35C4E2DOM.algoritmo.test. 86400 IN NSEC3	1 0 0 55556666 (
+					VFTH7KACUT5E8EHR593LDF6CPTDK1OOK
+					A RRSIG )
+			86400	RRSIG	NSEC3 1 3 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					eR5ISbXFPfFIoE5aB64skhMd780aEfzMPQ4U
+					RfXX8cdzSCBmMQwfKnCRfHMAdEmbiu+GXO69
+					NuPPiN3cSwrpgyap8gqjk6de+ZjpYEymKmod
+					Y6IWdAYriL09aZaK/P1ujOD51cJPsil/qHV6
+					IPe3sscNSaDEbA73FvP6eKSbTxXkYef8yGyZ
+					ZVHNqN1okW6Z6kOPKSKi9KbRrPNdQ6ayru2M
+					U5C9yzGVDXOs1P4GymdE2beO1CQfH3zauPnX
+					o9kr2BhaE9p55HFdWCPuzdeIO5CCB13R5oWu
+					klHk0q2GuND4/rKKXZzkPaDoMf2+dVpvRpRa
+					93En+18jgjlFV3AH2A== )
+VFTH7KACUT5E8EHR593LDF6CPTDK1OOK.algoritmo.test. 86400 IN NSEC3	1 0 0 55556666 (
+					LBM3L2REGVRIIQ77J6VJ6HHFMDMR0RON
+					NS SOA RRSIG DNSKEY NSEC3PARAM )
+			86400	RRSIG	NSEC3 1 3 86400 (
+					20270102184857 20261203184857 14806 algoritmo.test.
+					QrY77Zl5ZyXYDnzR7Akughv6kkNfrkJXJsE+
+					3UDgw9wgz5PR1hgBkvq5/zAY4KcCVCc9+sFN
+					9+EK5ey1HTigcMhyaunJMLa4nvIkWo4W8skJ
+					MYPkoXWRokzikjXjwcmP+b/qD+VAGHXtcKtW
+					deycD03cPNHCR+5WdmcQvByiUs1dEaQdylpB
+					vX+4OaVgtotA8DWJK/zuUc/6Tjze92liNk+D
+					97iOQ06LDKpXTIyRtF03B3+prixeM8+obxu3
+					KsdJZu90gmf4m7uOaVZxIxr9IpnfYHZ/KpHs
+					C3m6fPtteTZpfIB/6asZ4QheR85SB/ASl3iZ
+					GAmTq/6Mw+we0YDc5g== )

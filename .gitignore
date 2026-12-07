@@ -1,0 +1,14 @@
+# Llaves privadas DNSSEC (no subir por seguridad)
+*.private
+
+# Capturas de red pesadas
+*.pcap
+*.pcapng
+
+# Archivos temporales de BIND y Python
+*.jbk
+*.jnl
+*.log
+__pycache__/
+*.pyc
+.DS_Store

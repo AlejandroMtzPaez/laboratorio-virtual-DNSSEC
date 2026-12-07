@@ -1,0 +1,26 @@
+$TTL 86400
+@   IN  SOA ns.test. admin.test. (
+            2026120301 3600 900 604800 86400 )
+@        IN  NS  ns.test.
+ns.test. IN  A   172.30.0.70
+
+caduca.test.       IN  NS  ns.caduca.test.
+ns.caduca.test.    IN  A   172.30.0.70
+
+sinds.test.        IN  NS  ns.sinds.test.
+ns.sinds.test.     IN  A   172.30.0.70
+
+algoritmo.test.    IN  NS  ns.algoritmo.test.
+ns.algoritmo.test. IN  A   172.30.0.70
+; This is a zone-signing key, keyid 32164, for test.
+; Created: 20261203194908 (Thu Dec  3 14:49:08 2026)
+; Publish: 20261203194908 (Thu Dec  3 14:49:08 2026)
+; Activate: 20261203194908 (Thu Dec  3 14:49:08 2026)
+test. IN DNSKEY 256 3 13 uGlqU2p+wkgDokE+yBE0i82TvQ1DByetf/Z3lqWGizI6CgOGRUQlwqPb mfcsjpPxzhg+7FTr8Kdama1mbJtc3A==
+; This is a key-signing key, keyid 58394, for test.
+; Created: 20261203194908 (Thu Dec  3 14:49:08 2026)
+; Publish: 20261203194908 (Thu Dec  3 14:49:08 2026)
+; Activate: 20261203194908 (Thu Dec  3 14:49:08 2026)
+test. IN DNSKEY 257 3 13 EgDnFv+FhkeMguuGoRvf85naz71oJYC8R4j4MitVBgdD2UIP00Q4Q55U U47zz7sg/Tnx4MSZ41q9OPY3vR5qmg==
+caduca.test.		IN DS 62111 13 2 0B2652A4F358E018F058B1224DE162149ED90D55E65DA4305451E8DC 05B02351
+algoritmo.test.		IN DS 14611 1 2 302A90E11D0FDE62EECF1CCED417FCC4329B2FCA3198E464C8F925C6 EC52E98B

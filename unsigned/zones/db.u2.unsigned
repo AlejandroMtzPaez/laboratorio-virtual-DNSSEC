@@ -1,0 +1,11 @@
+$TTL 86400
+@ IN SOA ns.u2.unsigned. admin.u2.unsigned. (
+    2026120301 ; Serial
+    3600       ; Refresh
+    900        ; Retry
+    604800     ; Expire
+    86400      ; Negative Cache TTL
+)
+@   IN  NS  ns.u2.unsigned.
+ns  IN  A   172.30.0.20
+www IN  A   172.30.0.84

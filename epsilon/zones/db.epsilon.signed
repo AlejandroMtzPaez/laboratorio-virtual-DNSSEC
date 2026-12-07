@@ -1,0 +1,19 @@
+$TTL 86400
+@   IN  SOA ns.epsilon.signed. admin.epsilon.signed. (
+            2026120301 3600 900 604800 86400 )
+@                  IN  NS  ns.epsilon.signed.
+ns.epsilon.signed. IN  A   172.30.0.42
+alpha              IN  A   172.30.0.90
+datos              IN  A   172.30.0.91
+mail               IN  A   172.30.0.92
+www                IN  A   172.30.0.93
+; This is a zone-signing key, keyid 43029, for epsilon.signed.
+; Created: 20261203193120 (Thu Dec  3 14:31:20 2026)
+; Publish: 20261203193120 (Thu Dec  3 14:31:20 2026)
+; Activate: 20261203193120 (Thu Dec  3 14:31:20 2026)
+epsilon.signed. IN DNSKEY 256 3 8 AwEAAZLJ/ocYobe52nC0hFVGL/OK+C3SH+Rm+HPVqO8qx+Jauf1oLC2l Wyb8+qZs4zu4wvTVwUCxmhb82R+a1idYqUX1Z1mN0WLUTVnHemCpOPQ9 WGBT43L6hUtcujUBdnOg2Ml2lbsb6T55ugEowOn01V4TXMb4MSz0MhUw RVav23t+cip5jJfIqYN/qLmQXwvjyrzOFHGHKpDrxgIVbOlBlhKp685o EJEKYsCb6ZFc4pf7qt8PELTRDKo9F3el7KfHK7O+C70g4D3E86+c3h5U ksLFuAQTW/PbqWd4cgd3PsWGCGia8qwE3ZGey4v91U93pgEp5vfkY+4P OYy/JKMpCOE=
+; This is a key-signing key, keyid 64274, for epsilon.signed.
+; Created: 20261203193120 (Thu Dec  3 14:31:20 2026)
+; Publish: 20261203193120 (Thu Dec  3 14:31:20 2026)
+; Activate: 20261203193120 (Thu Dec  3 14:31:20 2026)
+epsilon.signed. IN DNSKEY 257 3 8 AwEAAcDPRR1qA3x4lqBS5OWTDcOK8jey1jd6SNotj81vkUIlE36q1wic JPu9ZuXGhNHKTbrM+sp5GL7Pdl3deFoOsupIm1l8MPKRhp07dKiv3HpY tDTQlD9cdJzX4g+u5F4kLdoIMyxe4RCf3Nz4XPqvj29jU18Ct65AHean zgvnd/tx68kgW06A8/M+y6HRYxpVRvczszc9QwYJ/2zLCCBZYAXzyrx4 AE2wR9L6QMOGg3RsMrJrcChpHLgFh4HJTrtStvnt0Ng07LoPVjQ3tZTK J84LEiL/FifTbj+XCiFabK5hjI+BoDbF58lMBvCT71VBsVNe7izYvuNX ApXjTkxiA6E=

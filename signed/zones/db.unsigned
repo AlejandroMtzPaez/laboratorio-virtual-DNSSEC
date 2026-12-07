@@ -1,0 +1,16 @@
+$TTL 86400
+@ IN SOA ns.unsigned. admin.unsigned. (
+    2026111801 ; Serial
+    3600       ; Refresh
+    900        ; Retry
+    604800     ; Expire
+    86400      ; Negative Cache TTL
+)
+@               IN  NS  ns.unsigned.
+ns.unsigned.    IN  A   172.30.0.20
+
+; ==================================
+; DELEGACION DOMINIO ALPHA.UNSIGNED
+; ==================================
+alpha.unsigned.     IN  NS  ns.alpha.unsigned.
+ns.alpha.unsigned.  IN  A   172.30.0.30

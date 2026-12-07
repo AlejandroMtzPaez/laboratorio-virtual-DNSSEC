@@ -1,0 +1,16 @@
+$TTL 86400
+@   IN  SOA ns.algoritmo.test. admin.algoritmo.test. (
+            2026120301 3600 900 604800 86400 )
+@                    IN  NS  ns.algoritmo.test.
+ns.algoritmo.test.   IN  A   172.30.0.70
+www                  IN  A   172.30.0.97
+; This is a key-signing key, keyid 14611, for algoritmo.test.
+; Created: 20261203194857 (Thu Dec  3 14:48:57 2026)
+; Publish: 20261203194857 (Thu Dec  3 14:48:57 2026)
+; Activate: 20261203194857 (Thu Dec  3 14:48:57 2026)
+algoritmo.test. IN DNSKEY 257 3 8 AwEAAcomg5L7hcme8Zx4SbPSVBdIqczklqQ31qUPCJ1VnSULHkQRiFc1 xkQDNINAlkwCgygROXqB6hjcBRw4rW8LTa3NtkigpGitz0ZvRtB/ET02 Zqtvo7kHhrHeRhAKwlc+GLRYw4AXCNjMm6pki/4KvVE5h8XcQ3kWKi1P rLETR4OAS+ncLiZqaccwB6A9m6EejkB2rQLyH0ijlg6Q1RSD2t6dc1DO TYzpYu8TdIWNpN5rWLgU6ScZAGwtGTTwwJigL/X8qSpR6G8OcAwi3wTy qfjHtrQyHioPCZe5ccrVwvRq/5PgQ/WJKs/LWQFpHLxAeSmsF9o2hsxM 3yVBBiSV+ZE=
+; This is a zone-signing key, keyid 14806, for algoritmo.test.
+; Created: 20261203194857 (Thu Dec  3 14:48:57 2026)
+; Publish: 20261203194857 (Thu Dec  3 14:48:57 2026)
+; Activate: 20261203194857 (Thu Dec  3 14:48:57 2026)
+algoritmo.test. IN DNSKEY 256 3 8 AwEAAbroCT/dI9oTbJYX2UwVUxTnTLTpJ59OnVnBq3UrcJ/uaPVWjmM0 wh+/92ktQKENfchsANgxyiqzeA2ebdgbfwU3AgnlEO2jWvTD3H/REeRM aggqUpTVlrPK0ALnw458zxtQ+N/QI/CCVio7/6AujY9EqvWlklV9d/lx tkFEbyfs4siNeUZDoQTSZ8fDm2L8jxb7LcJBrg3cKRF0Ef91pu/dfTDv ceGstoeVjkHf5TmV0LjAKbFxwMzqKuezO6PHC2/HSXhFo4OZyetKA7tQ xzGf6Sfc+VSG2KZAwa9sNJ5B0+acjKpzRTTV/c3GF6T9Ke7stxcX+Gwl W5Jp/l51rP0=

@@ -1,0 +1,238 @@
+
+--- . (172.30.0.10) ---
+DNSKEY (TTL 86400s):
+  tag=60559 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+  tag=29209 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+Registro SOA (.): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=29209 (ZSK - firma registros de zona) | autor=. | 2026-12-03 18:52 a 2027-01-02 18:52 UTC -> Vigente
+  key_tag=60559 (KSK - firma llaves DNSKEY) | autor=. | 2026-12-03 18:52 a 2027-01-02 18:52 UTC -> Vigente
+RRSIG(SOA) (TTL 86400s):
+  key_tag=29209 (ZSK - firma registros de zona) | autor=. | 2026-12-03 18:52 a 2027-01-02 18:52 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+Recursivos (.): .100=NOERROR (0.25ms, 170B) | .101=NOERROR AD=True (0.23ms, 170B)
+
+--- unsigned (172.30.0.20) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro SOA (unsigned): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en '.': ausente (delegacion insegura o cadena rota)
+Recursivos (unsigned): .100=NOERROR (0.19ms, 82B) | .101=NOERROR AD=False (0.19ms, 82B)
+
+--- alpha.unsigned (172.30.0.30) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.alpha.unsigned): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'unsigned': ausente (delegacion insegura o cadena rota)
+Recursivos (www.alpha.unsigned): .100=NOERROR (0.16ms, 63B) | .101=NOERROR AD=False (0.16ms, 63B)
+
+--- u1.unsigned (172.30.0.20) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.u1.unsigned): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'unsigned': ausente (delegacion insegura o cadena rota)
+Recursivos (www.u1.unsigned): .100=NOERROR (0.15ms, 60B) | .101=NOERROR AD=False (0.15ms, 60B)
+
+--- u2.unsigned (172.30.0.20) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.u2.unsigned): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'unsigned': ausente (delegacion insegura o cadena rota)
+Recursivos (www.u2.unsigned): .100=NOERROR (0.17ms, 60B) | .101=NOERROR AD=False (0.15ms, 60B)
+
+--- u3.unsigned (172.30.0.20) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.u3.unsigned): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'unsigned': ausente (delegacion insegura o cadena rota)
+Recursivos (www.u3.unsigned): .100=NOERROR (0.15ms, 60B) | .101=NOERROR AD=False (0.15ms, 60B)
+
+--- signed (172.30.0.40) ---
+DNSKEY (TTL 86400s):
+  tag=60724 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+  tag=30778 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+Registro SOA (signed): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=30778 (KSK - firma llaves DNSKEY) | autor=signed. | 2026-12-03 18:36 a 2027-01-02 18:36 UTC -> Vigente
+  key_tag=60724 (ZSK - firma registros de zona) | autor=signed. | 2026-12-03 18:36 a 2027-01-02 18:36 UTC -> Vigente
+RRSIG(SOA) (TTL 86400s):
+  key_tag=60724 (ZSK - firma registros de zona) | autor=signed. | 2026-12-03 18:36 a 2027-01-02 18:36 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en '.' (TTL 86400s):
+  tag=30778 alg=13 digest=SHA256 -> coincide con KSK
+Recursivos (signed): .100=NOERROR (0.23ms, 182B) | .101=NOERROR AD=True (0.25ms, 182B)
+
+--- beta.signed (172.30.0.50) ---
+DNSKEY (TTL 86400s):
+  tag=12459 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+  tag=26062 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+Registro A (www.beta.signed): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=12459 (KSK - firma llaves DNSKEY) | autor=beta.signed. | 2026-11-27 00:00 a 2026-12-27 00:00 UTC -> Vigente
+  key_tag=26062 (ZSK - firma registros de zona) | autor=beta.signed. | 2026-11-27 00:00 a 2026-12-27 00:00 UTC -> Vigente
+RRSIG(A) (TTL 86400s):
+  key_tag=26062 (ZSK - firma registros de zona) | autor=beta.signed. | 2026-11-27 00:00 a 2026-12-27 00:00 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en 'signed' (TTL 86400s):
+  tag=12459 alg=13 digest=SHA256 -> coincide con KSK
+Recursivos (www.beta.signed): .100=NOERROR (0.22ms, 167B) | .101=NOERROR AD=True (0.20ms, 167B)
+
+--- gamma.signed (172.30.0.60) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.gamma.signed): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'signed': ausente (delegacion insegura o cadena rota)
+Recursivos (www.gamma.signed): .100=NOERROR (0.18ms, 61B) | .101=NOERROR AD=False (0.17ms, 61B)
+
+--- delta.signed (172.30.0.41) ---
+DNSKEY (TTL 86400s):
+  tag=63157 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+  tag=55416 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+Registro A (www.delta.signed): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=55416 (KSK - firma llaves DNSKEY) | autor=delta.signed. | 2026-12-03 18:30 a 2027-01-02 18:30 UTC -> Vigente
+  key_tag=63157 (ZSK - firma registros de zona) | autor=delta.signed. | 2026-12-03 18:30 a 2027-01-02 18:30 UTC -> Vigente
+RRSIG(A) (TTL 86400s):
+  key_tag=63157 (ZSK - firma registros de zona) | autor=delta.signed. | 2026-12-03 18:30 a 2027-01-02 18:30 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC (siguiente: ns.delta.signed., TTL 86400s) | NSEC3PARAM: no
+DS en 'signed' (TTL 86400s):
+  tag=55416 alg=13 digest=SHA256 -> coincide con KSK
+Recursivos (www.delta.signed): .100=NOERROR (0.21ms, 169B) | .101=NOERROR AD=True (0.23ms, 169B)
+
+--- epsilon.signed (172.30.0.42) ---
+DNSKEY (TTL 86400s):
+  tag=43029 | ZSK - firma registros de zona | alg=RSASHA256 | estado=Valida
+  tag=64274 | KSK - firma llaves DNSKEY | alg=RSASHA256 | estado=Valida
+Registro A (www.epsilon.signed): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=43029 (ZSK - firma registros de zona) | autor=epsilon.signed. | 2026-12-03 18:31 a 2027-01-02 18:31 UTC -> Vigente
+  key_tag=64274 (KSK - firma llaves DNSKEY) | autor=epsilon.signed. | 2026-12-03 18:31 a 2027-01-02 18:31 UTC -> Vigente
+RRSIG(A) (TTL 86400s):
+  key_tag=43029 (ZSK - firma registros de zona) | autor=epsilon.signed. | 2026-12-03 18:31 a 2027-01-02 18:31 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en 'signed' (TTL 86400s):
+  tag=64274 alg=8 digest=SHA256 -> coincide con KSK
+Recursivos (www.epsilon.signed): .100=NOERROR (0.23ms, 365B) | .101=NOERROR AD=True (0.26ms, 365B)
+
+--- zeta.signed (172.30.0.43) ---
+DNSKEY: no presenta (zona sin firmar)
+Registro A (www.zeta.signed): TTL 86400s
+Negacion: Sin negacion autenticada | NSEC3PARAM: no
+DS en 'signed': ausente (delegacion insegura o cadena rota)
+Recursivos (www.zeta.signed): .100=NOERROR (0.16ms, 60B) | .101=NOERROR AD=False (0.14ms, 60B)
+
+--- test (172.30.0.70) ---
+DNSKEY (TTL 86400s):
+  tag=58394 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+  tag=32164 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+Registro SOA (test): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=32164 (ZSK - firma registros de zona) | autor=test. | 2026-12-03 18:49 a 2027-01-02 18:49 UTC -> Vigente
+  key_tag=58394 (KSK - firma llaves DNSKEY) | autor=test. | 2026-12-03 18:49 a 2027-01-02 18:49 UTC -> Vigente
+RRSIG(SOA) (TTL 86400s):
+  key_tag=32164 (ZSK - firma registros de zona) | autor=test. | 2026-12-03 18:49 a 2027-01-02 18:49 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en '.' (TTL 86400s):
+  tag=58394 alg=13 digest=SHA256 -> coincide con KSK
+Recursivos (test): .100=NOERROR (0.46ms, 178B) | .101=NOERROR AD=True (0.27ms, 178B)
+
+--- caduca.test (172.30.0.70) ---
+DNSKEY (TTL 86400s):
+  tag=31289 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+  tag=62111 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+Registro A (www.caduca.test): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=31289 (ZSK - firma registros de zona) | autor=caduca.test. | 2026-11-01 00:00 a 2026-11-15 00:00 UTC -> Expirada
+  key_tag=62111 (KSK - firma llaves DNSKEY) | autor=caduca.test. | 2026-11-01 00:00 a 2026-11-15 00:00 UTC -> Expirada
+RRSIG(A) (TTL 86400s):
+  key_tag=31289 (ZSK - firma registros de zona) | autor=caduca.test. | 2026-11-01 00:00 a 2026-11-15 00:00 UTC -> Expirada
+Validacion de firmas: FALLO (ValidationFailure)
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en 'test' (TTL 86400s):
+  tag=62111 alg=13 digest=SHA256 -> coincide con KSK
+Recursivos (www.caduca.test): .100=NOERROR (0.18ms, 167B) | .101=SERVFAIL AD=False (2.07ms, 68B)
+
+--- sinds.test (172.30.0.70) ---
+DNSKEY (TTL 86400s):
+  tag=62840 | KSK - firma llaves DNSKEY | alg=ECDSAP256SHA256 | estado=Valida
+  tag=59766 | ZSK - firma registros de zona | alg=ECDSAP256SHA256 | estado=Valida
+Registro A (www.sinds.test): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=59766 (ZSK - firma registros de zona) | autor=sinds.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+  key_tag=62840 (KSK - firma llaves DNSKEY) | autor=sinds.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+RRSIG(A) (TTL 86400s):
+  key_tag=59766 (ZSK - firma registros de zona) | autor=sinds.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+Validacion de firmas: OK
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en 'test': ausente (delegacion insegura o cadena rota)
+Recursivos (www.sinds.test): .100=NOERROR (0.23ms, 165B) | .101=NOERROR AD=False (0.18ms, 165B)
+
+--- algoritmo.test (172.30.0.70) ---
+DNSKEY (TTL 86400s):
+  tag=30124 | ZSK - firma registros de zona | alg=NO_AUTORIZADO(1) | estado=Invalida (RFC 8624)
+  tag=38393 | KSK - firma llaves DNSKEY | alg=NO_AUTORIZADO(1) | estado=Invalida (RFC 8624)
+Registro A (www.algoritmo.test): TTL 86400s
+RRSIG(DNSKEY) (TTL 86400s):
+  key_tag=14611 (Clave desconocida) | autor=algoritmo.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+  key_tag=14806 (Clave desconocida) | autor=algoritmo.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+RRSIG(A) (TTL 86400s):
+  key_tag=14806 (Clave desconocida) | autor=algoritmo.test. | 2026-12-03 18:48 a 2027-01-02 18:48 UTC -> Vigente
+Validacion de firmas: FALLO (algoritmo no autorizado o firma faltante)
+Negacion: NSEC3 (alg=1, iteraciones=0, TTL 86400s) | NSEC3PARAM: si (TTL 0s)
+DS en 'test' (TTL 86400s):
+  DS no coincide con KSK valida o usa algoritmo prohibido
+Recursivos (www.algoritmo.test): .100=NOERROR (0.22ms, 365B) | .101=NOERROR AD=False (0.19ms, 365B)
+
+--- Prueba Zone Walking: delta.signed (172.30.0.41) ---
+  NSEC expone -> alpha.delta.signed
+  NSEC expone -> datos.delta.signed
+  NSEC expone -> mail.delta.signed
+  NSEC expone -> ns.delta.signed
+  NSEC expone -> www.delta.signed
+  NSEC expone -> delta.signed
+
+--- Prueba Zone Walking: epsilon.signed (172.30.0.42) ---
+  Bloqueado por NSEC3 (hash: FVCFNHA8FSJRURMNG68286DUCUHUU6H1.epsilon.signed)
+
+--- Arbol DNS y dependencias desde raiz ---
+. (raiz)           -> CUMPLE RFC (cadena integra, AD=True)
+  |- unsigned           -> SIN FIRMAR
+    |- alpha.unsigned     -> SIN FIRMAR
+    |- u1.unsigned        -> SIN FIRMAR
+    |- u2.unsigned        -> SIN FIRMAR
+    |- u3.unsigned        -> SIN FIRMAR
+  |- signed             -> CUMPLE RFC (cadena integra, AD=True)
+    |- beta.signed        -> CUMPLE RFC (cadena integra, AD=True)
+    |- gamma.signed       -> SIN FIRMAR
+    |- delta.signed       -> CUMPLE RFC (cadena integra, AD=True)
+    |- epsilon.signed     -> CUMPLE RFC (cadena integra, AD=True)
+    |- zeta.signed        -> SIN FIRMAR
+  |- test               -> CUMPLE RFC (cadena integra, AD=True)
+    |- caduca.test        -> FALLO RFC: firma expirada (.101=SERVFAIL)
+    |- sinds.test         -> CADENA ROTA: falta DS en padre (.101=NOERROR, AD=False)
+    |- algoritmo.test     -> FALLO RFC 8624: algoritmo prohibido (.101=NOERROR, AD=False)
+
+--- Tabla de metricas (.100 vs .101) ---
+Dominio           100_Resp   100_ms  100_B | 101_Resp  AD      101_ms  101_B
+.                 NOERROR      0.25    170 | NOERROR   True      0.23    170
+unsigned          NOERROR      0.19     82 | NOERROR   False     0.19     82
+alpha.unsigned    NOERROR      0.16     63 | NOERROR   False     0.16     63
+u1.unsigned       NOERROR      0.15     60 | NOERROR   False     0.15     60
+u2.unsigned       NOERROR      0.17     60 | NOERROR   False     0.15     60
+u3.unsigned       NOERROR      0.15     60 | NOERROR   False     0.15     60
+signed            NOERROR      0.23    182 | NOERROR   True      0.25    182
+beta.signed       NOERROR      0.22    167 | NOERROR   True      0.20    167
+gamma.signed      NOERROR      0.18     61 | NOERROR   False     0.17     61
+delta.signed      NOERROR      0.21    169 | NOERROR   True      0.23    169
+epsilon.signed    NOERROR      0.23    365 | NOERROR   True      0.26    365
+zeta.signed       NOERROR      0.16     60 | NOERROR   False     0.14     60
+test              NOERROR      0.46    178 | NOERROR   True      0.27    178
+caduca.test       NOERROR      0.18    167 | SERVFAIL  False     2.07     68
+sinds.test        NOERROR      0.23    165 | NOERROR   False     0.18    165
+algoritmo.test    NOERROR      0.22    365 | NOERROR   False     0.19    365

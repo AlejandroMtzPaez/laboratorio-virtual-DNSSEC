@@ -1,0 +1,82 @@
+; File written on Thu Dec  3 14:54:42 2026
+; dnssec-signzone version 9.20.30-1-Debian
+caduca.test.		86400	IN SOA	ns.caduca.test. admin.caduca.test. (
+					2026120301 ; serial
+					3600       ; refresh (1 hour)
+					900        ; retry (15 minutes)
+					604800     ; expire (1 week)
+					86400      ; minimum (1 day)
+					)
+			86400	RRSIG	SOA 13 2 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					vp6EBHF3gZzaoG8EYq82cMLNrtEgRD/lUgly
+					vRWMnLA2tMRSS7QQyuU/5fvy2zI4MZWVq3wO
+					fpMrTjjhaeHOWw== )
+			86400	NS	ns.caduca.test.
+			86400	RRSIG	NS 13 2 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					vUOqt48DXHbM3RG7arUiAwBUmILcPIEnpnLT
+					gUrw9CMhSlwV5nxOtLyYNz4+2yF31ZYvFr3D
+					ZPrl7PMBQj/hOw== )
+			86400	DNSKEY	256 3 13 (
+					KERcpMohugGmARGRUarxU9TfNjQSECjfWcem
+					lb0Fj3SdJ2kBlb38jeCBIYDGMnAS8oLeI9TY
+					cplzuer2kUMG7A==
+					) ; ZSK; alg = ECDSAP256SHA256 ; key id = 31289
+			86400	DNSKEY	257 3 13 (
+					xLCwGQLvJAahJSMyQc0M8nwqiJ+IFrnmRhRA
+					Pyjfu+raa77gtckwhtrE5iNzoTGV0h5MJ0tH
+					TnA5Gb01b8qKAw==
+					) ; KSK; alg = ECDSAP256SHA256 ; key id = 62111
+			86400	RRSIG	DNSKEY 13 2 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					abQZ2yUPgzWwrLtczSCwIlqC8feULm0DV9zi
+					AKkZLfuy2V1uFTWff3VRfZlUrRTtoKu7FIHs
+					j2Mlc/fCFMgs6w== )
+			86400	RRSIG	DNSKEY 13 2 86400 (
+					20261115000000 20261101000000 62111 caduca.test.
+					rrGQFzDw+g3Yav9RAKUek5UPSv0+kHah+xN6
+					5s+UuN3Wd5a6DZ/vlz6o7JNJ592SQni92aLQ
+					qec+BtGwqrBpxg== )
+			0	NSEC3PARAM 1 0 0 11112222
+			0	RRSIG	NSEC3PARAM 13 2 0 (
+					20261115000000 20261101000000 31289 caduca.test.
+					e6V3ujYDJoC2EyvO4INwLByvNa6vLG/c6B6l
+					pQBKRVi8qjhX+KZBItlnn5mb388Mh8OHLeuq
+					htQ84UiPmirn7A== )
+ns.caduca.test.		86400	IN A	172.30.0.70
+			86400	RRSIG	A 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					oRxDRIFkzQDPwrV7yryaW3Cfg+JfN+vJw8Kv
+					XZYZABMypOGWEwNe1haAzdPkDptdO0IHYqB9
+					EsKKKoC3h19MHg== )
+www.caduca.test.	86400	IN A	172.30.0.95
+			86400	RRSIG	A 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					xp2vt/iWw3q0ZTJFrmfC14DL3aOIwWFDuLqQ
+					bFJhpPW1NI3tJroHTs4fN6GoAaM3uJ8cUxXg
+					bCTkL4zWvf46/w== )
+N1LHCV3SJC80HS39VCAS66HE9V6IP5TN.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
+					RQUK2FURPGK01VAI72EK541FU2E1C556
+					A RRSIG )
+			86400	RRSIG	NSEC3 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					kPVmgU8qv8Sz11iW9fro+9B+ivOctmpwbxAB
+					3GOQSshRSyrIo49/zDtSb7KNX9VyU8e1P76T
+					bvfpXsBZewJtHA== )
+RQUK2FURPGK01VAI72EK541FU2E1C556.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
+					TJ4ECFTJTU5N6VUTCSHM5E2KAN4KBMKU
+					A RRSIG )
+			86400	RRSIG	NSEC3 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					EKMx/G33h6l7+dTjjxXCEPtDdJyfMLdVvBG8
+					nyFSHWBu82ToErtjreoIN59pwWLAuD3bIrAe
+					dXn0lGw+oPINUA== )
+TJ4ECFTJTU5N6VUTCSHM5E2KAN4KBMKU.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
+					N1LHCV3SJC80HS39VCAS66HE9V6IP5TN
+					NS SOA RRSIG DNSKEY NSEC3PARAM )
+			86400	RRSIG	NSEC3 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					wRiXKMYrD9mtrYdtS4yHxsTw7iFnGCY3MrNO
+					Ao5X/pR0eFGVDaoMS18qE614JwzXq461TjL+
+					MFriybjRsPQYBA== )

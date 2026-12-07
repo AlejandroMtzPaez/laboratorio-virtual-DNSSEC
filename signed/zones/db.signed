@@ -1,0 +1,39 @@
+$TTL 86400
+@   IN  SOA ns.signed. admin.signed. (
+            2026120301 ; Serial
+            3600       ; Refresh
+            900        ; Retry
+            604800     ; Expire
+            86400 )    ; Minimum
+@           IN  NS  ns.signed.
+ns.signed.  IN  A   172.30.0.40
+
+; Subdominios Actividad 3
+beta.signed.     IN  NS  ns.beta.signed.
+ns.beta.signed.  IN  A   172.30.0.50
+
+gamma.signed.    IN  NS  ns.gamma.signed.
+ns.gamma.signed. IN  A   172.30.0.60
+
+; 3 nuevos subdominios Actividad 4
+delta.signed.    IN  NS  ns.delta.signed.
+ns.delta.signed. IN  A   172.30.0.41
+
+epsilon.signed.    IN  NS  ns.epsilon.signed.
+ns.epsilon.signed. IN  A   172.30.0.42
+
+zeta.signed.     IN  NS  ns.zeta.signed.
+ns.zeta.signed.  IN  A   172.30.0.43
+; This is a key-signing key, keyid 30778, for signed.
+; Created: 20261127005440 (Fri Nov 27 00:54:40 2026)
+; Publish: 20261127005440 (Fri Nov 27 00:54:40 2026)
+; Activate: 20261127005440 (Fri Nov 27 00:54:40 2026)
+signed. IN DNSKEY 257 3 13 yDAxOUydpLs+LhG9fBSq7GFr00Wua0aeAN7XhDvGGY1hp3p5g6ifLuz9 kQAGLaH4Pz4dA2Aw8+75Krjb7hBFdw==
+; This is a zone-signing key, keyid 60724, for signed.
+; Created: 20261127005440 (Fri Nov 27 00:54:40 2026)
+; Publish: 20261127005440 (Fri Nov 27 00:54:40 2026)
+; Activate: 20261127005440 (Fri Nov 27 00:54:40 2026)
+signed. IN DNSKEY 256 3 13 +Dp1fitePb/1541zvp0lct2tOqFnlSXrJYW8jZRaNf05JTcsf+FMptRy KRcjqRxHOund9+HpnyKQiMQWtkc5gw==
+beta.signed.		IN DS 12459 13 2 FD66494C9E72F9C6EF292F9ABD1C013AA2FF69FC39195B2573F6901D 4A43F655
+delta.signed.		IN DS 55416 13 2 F65794ECD10CD2184BC15203E8C9B557202A062339CBDD8B452D5A71 D91C6C48
+epsilon.signed.		IN DS 64274 8 2 3253EE405BA142D689834992BE33C2795D2BF9B7771E1A716A4070DD 05F1D7A1
