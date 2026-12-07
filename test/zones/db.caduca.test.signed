@@ -1,7 +1,7 @@
-; File written on Thu Dec  3 14:54:42 2026
+; File written on Sun Dec  6 20:22:58 2026
 ; dnssec-signzone version 9.20.30-1-Debian
 caduca.test.		86400	IN SOA	ns.caduca.test. admin.caduca.test. (
-					2026120301 ; serial
+					2026120302 ; serial
 					3600       ; refresh (1 hour)
 					900        ; retry (15 minutes)
 					604800     ; expire (1 week)
@@ -9,15 +9,15 @@ caduca.test.		86400	IN SOA	ns.caduca.test. admin.caduca.test. (
 					)
 			86400	RRSIG	SOA 13 2 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					vp6EBHF3gZzaoG8EYq82cMLNrtEgRD/lUgly
-					vRWMnLA2tMRSS7QQyuU/5fvy2zI4MZWVq3wO
-					fpMrTjjhaeHOWw== )
+					lRH4hn4S5uh1p8118C9h4FsvMP0rDCacubVu
+					GHGKtnJF8+PqGwwiUQgsHuLooamTaO5oCSM6
+					byygdqmv8joAbw== )
 			86400	NS	ns.caduca.test.
 			86400	RRSIG	NS 13 2 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					vUOqt48DXHbM3RG7arUiAwBUmILcPIEnpnLT
-					gUrw9CMhSlwV5nxOtLyYNz4+2yF31ZYvFr3D
-					ZPrl7PMBQj/hOw== )
+					+OY6qe1ZJEaVPncmUBo6rXG0fx1FfAf4zoh6
+					uw/HR7iR6e28a/T1E/WB3jzA988vLojwrHHm
+					sP1jUEG5quz2Iw== )
 			86400	DNSKEY	256 3 13 (
 					KERcpMohugGmARGRUarxU9TfNjQSECjfWcem
 					lb0Fj3SdJ2kBlb38jeCBIYDGMnAS8oLeI9TY
@@ -30,53 +30,53 @@ caduca.test.		86400	IN SOA	ns.caduca.test. admin.caduca.test. (
 					) ; KSK; alg = ECDSAP256SHA256 ; key id = 62111
 			86400	RRSIG	DNSKEY 13 2 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					abQZ2yUPgzWwrLtczSCwIlqC8feULm0DV9zi
-					AKkZLfuy2V1uFTWff3VRfZlUrRTtoKu7FIHs
-					j2Mlc/fCFMgs6w== )
+					+yaDa47TxmJQmG3o/ql1/Nf160Bu8GsnkHVq
+					JnzoQ6R0Vm8jlv02xx71MUIn+cBPTyl1mHNp
+					Gibnri55b501pQ== )
 			86400	RRSIG	DNSKEY 13 2 86400 (
 					20261115000000 20261101000000 62111 caduca.test.
-					rrGQFzDw+g3Yav9RAKUek5UPSv0+kHah+xN6
-					5s+UuN3Wd5a6DZ/vlz6o7JNJ592SQni92aLQ
-					qec+BtGwqrBpxg== )
-			0	NSEC3PARAM 1 0 0 11112222
+					VcGP/PE6CKLCD4FuG8h0T/4MXtWBdXdXrI/I
+					Pm0IzI7rQ+gCMNj2NuwwdtYNlFmRDAlizVrD
+					myUzJZs2uN432Q== )
+			0	NSEC3PARAM 1 0 0 -
 			0	RRSIG	NSEC3PARAM 13 2 0 (
 					20261115000000 20261101000000 31289 caduca.test.
-					e6V3ujYDJoC2EyvO4INwLByvNa6vLG/c6B6l
-					pQBKRVi8qjhX+KZBItlnn5mb388Mh8OHLeuq
-					htQ84UiPmirn7A== )
+					cIq+yUYYMylbnj4u7L98a9hjPOzX51tw11y0
+					YCEln5V8cA6+7BEchqEVaZ8gYm8/9BPqj9HD
+					Mu1subhkQWdiwQ== )
 ns.caduca.test.		86400	IN A	172.30.0.70
 			86400	RRSIG	A 13 3 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					oRxDRIFkzQDPwrV7yryaW3Cfg+JfN+vJw8Kv
-					XZYZABMypOGWEwNe1haAzdPkDptdO0IHYqB9
-					EsKKKoC3h19MHg== )
+					bwA2iEPJy03MUe4x51TYJFx1P7YgTgrJL+Es
+					rAhbLRiW5vUEvq4p+HtbY7DgetY6oNBuc7zt
+					SPpkyBEv2pqzOA== )
 www.caduca.test.	86400	IN A	172.30.0.95
 			86400	RRSIG	A 13 3 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					xp2vt/iWw3q0ZTJFrmfC14DL3aOIwWFDuLqQ
-					bFJhpPW1NI3tJroHTs4fN6GoAaM3uJ8cUxXg
-					bCTkL4zWvf46/w== )
-N1LHCV3SJC80HS39VCAS66HE9V6IP5TN.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
-					RQUK2FURPGK01VAI72EK541FU2E1C556
-					A RRSIG )
-			86400	RRSIG	NSEC3 13 3 86400 (
-					20261115000000 20261101000000 31289 caduca.test.
-					kPVmgU8qv8Sz11iW9fro+9B+ivOctmpwbxAB
-					3GOQSshRSyrIo49/zDtSb7KNX9VyU8e1P76T
-					bvfpXsBZewJtHA== )
-RQUK2FURPGK01VAI72EK541FU2E1C556.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
-					TJ4ECFTJTU5N6VUTCSHM5E2KAN4KBMKU
-					A RRSIG )
-			86400	RRSIG	NSEC3 13 3 86400 (
-					20261115000000 20261101000000 31289 caduca.test.
-					EKMx/G33h6l7+dTjjxXCEPtDdJyfMLdVvBG8
-					nyFSHWBu82ToErtjreoIN59pwWLAuD3bIrAe
-					dXn0lGw+oPINUA== )
-TJ4ECFTJTU5N6VUTCSHM5E2KAN4KBMKU.caduca.test. 86400 IN NSEC3 1 0 0 11112222 (
-					N1LHCV3SJC80HS39VCAS66HE9V6IP5TN
+					9AdJUaALzA3VmvLdPvWLc2bM1M0H9pnVVCRU
+					6ol4GYMZpQsIaRKDD2BjzfuET45UMJwar52w
+					SsXOepn3wVMKWw== )
+9JECV0HGF9JKF3JRMTAAE70B4VUVU6LA.caduca.test. 86400 IN NSEC3 1 0 0 - (
+					RDDK7CMKBQ1FAQU14N82L3PGPN0ERN8H
 					NS SOA RRSIG DNSKEY NSEC3PARAM )
 			86400	RRSIG	NSEC3 13 3 86400 (
 					20261115000000 20261101000000 31289 caduca.test.
-					wRiXKMYrD9mtrYdtS4yHxsTw7iFnGCY3MrNO
-					Ao5X/pR0eFGVDaoMS18qE614JwzXq461TjL+
-					MFriybjRsPQYBA== )
+					RXcCiImJRU0xHU+1ypXanNconpzIMoH47ori
+					pvmKsk9GNyJi9n/qcLHYvPiiH6lfCaTQOQMb
+					57znh8uDp5IHFA== )
+RDDK7CMKBQ1FAQU14N82L3PGPN0ERN8H.caduca.test. 86400 IN NSEC3 1 0 0 - (
+					RKUR0FBUU68THL36IDCVJF8IRD8H7PVF
+					A RRSIG )
+			86400	RRSIG	NSEC3 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					ebm2KjTBu2ISJfGNd+mmKMr4Os1F3O6o0WIR
+					J4DPhyg9W1FpaMWy9maqRNg0aU/323BuJlk3
+					BlOMuPqtpw4D+Q== )
+RKUR0FBUU68THL36IDCVJF8IRD8H7PVF.caduca.test. 86400 IN NSEC3 1 0 0 - (
+					9JECV0HGF9JKF3JRMTAAE70B4VUVU6LA
+					A RRSIG )
+			86400	RRSIG	NSEC3 13 3 86400 (
+					20261115000000 20261101000000 31289 caduca.test.
+					lTu9gxMhG6P64FzKuonDRM/2Ug97eZOdP+2j
+					Y2g7srd8U3N0CL6zCjPFA9R+ZaRSwx3bFURZ
+					DgLPCnRSDChLUg== )
